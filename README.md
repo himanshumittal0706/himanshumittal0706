@@ -1,39 +1,120 @@
-![logo](https://github.com/himanshumittal0706/himanshumittal0706/blob/main/Github_banner.png)
-<h2 align="center">Hi 👋, I'm Himanshu Mittal</h2>
-<h3 align="center">A passionate Software Developer from India currently working in Incture Technologies</h3>
 
-<img align="right" alt="coding" width="400" src="https://camo.githubusercontent.com/19db51af5f90f1b152bc0b9078f5fe97053955be5074f03f17019c70345bdcdb/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966" >
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=himanshu-whatstool&label=Profile%20views&color=0e75b6&style=flat" alt="himanshu" /> </p>
+\<h2 align="center">Hi 👋, I'm Himanshu Mittal\</h2>
+\<h3 align="center">SAP UI5 | SAP Fiori | SAP S/4HANA Developer\</h3>
 
-- 🔭 I’m currently working at [Incture Technology](https://incture.com/)
+\<p align="center">
+&#x20; \<strong>Building Enterprise Applications & Modern Business Solutions\</strong>
+\</p>
 
-- 🌱 I’m currently learning **ReactJs, NodeJs, Bootstrap, MaterialUi, Ant Design, SQL**
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=himanshumittal0706&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=himanshumittal0706\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
+\</p>
 
-- 🤝 I’m looking for help with [Incture Technology](https://incture.com/)
+\<img align="right" alt="Coding" width="380" src="[https://camo.githubusercontent.com/19db51af5f90f1b152bc0b9078f5fe97053955be5074f03f17019c70345bdcdb/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966](https://camo.githubusercontent.com/19db51af5f90f1b152bc0b9078f5fe97053955be5074f03f17019c70345bdcdb/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966)" />
 
-- 👨‍💻 All of my projects are available at [https://ancienttrip.com/](https://ancienttrip.com/)
+### 👨‍💻 About Me
 
-- 📝 I regularly write articles on [https://mittal420.hashnode.dev/](https://mittal420.hashnode.dev/)
+- 💼 Software Engineer at [Incture Technologies](https://incture.com/)
+- 🚀 Working on enterprise application development using **SAP UI5 and SAP Fiori**.
+- 🏢 Interested in **SAP S/4HANA, SAP ERP, SAP BTP and Enterprise Solutions**.
+- 💻 Experienced in JavaScript, React.js, TypeScript, Node.js and modern frontend technologies.
+- 🔗 Interested in SAP integration, OData services, REST APIs and backend communication.
+- 🌱 Continuously learning SAP technologies and modern application development.
+- 🎯 Passionate about building scalable, user-friendly and business-focused applications.
+- 📫 Reach me at: [**himanshumittal0706@gmail.com**](mailto\:himanshumittal0706@gmail.com)
 
-- 💬 Ask me about **Proficient in multiple programming languages FullStack Development with 3+ years of expertise in React JS, Javascript, Typescript, Node JS, NextJS, Bootstrap 5, HTML5, CSS3. I’m looking for a company that will enable me to discover my talents and abilities and make the most of them to advance my objectives.**
+---
 
-- 📫 How to reach me **himanshumittal0706@gmail.com**
+### 🛠️ Technical Skills
 
-- ⚡ Fun fact **simple living, high thinking**
+**SAP Technologies**
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/himanshu-uoi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="himanshu-uoi" height="30" width="40" /></a>
-<a href="https://fb.com/himanshu.mittal.73113528" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="himanshu.mittal.73113528" height="30" width="40" /></a>
-<a href="https://hashnode.com/https://mittal420.hashnode.dev/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="https://mittal420.hashnode.dev/" height="30" width="40" /></a>
-</p>
+\<p>   \<img src="[https://img.shields.io/badge/SAP%20UI5-0FAF75?style=for-the-badge&logo=sap&logoColor=white](https://img.shields.io/badge/SAP%20UI5-0FAF75?style=for-the-badge\&logo=sap\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SAP%20Fiori-0FAF75?style=for-the-badge&logo=sap&logoColor=white](https://img.shields.io/badge/SAP%20Fiori-0FAF75?style=for-the-badge\&logo=sap\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SAP%20S%2F4HANA-0070F2?style=for-the-badge&logo=sap&logoColor=white](https://img.shields.io/badge/SAP%20S%2F4HANA-0070F2?style=for-the-badge\&logo=sap\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SAP%20BTP-0070F2?style=for-the-badge&logo=sap&logoColor=white](https://img.shields.io/badge/SAP%20BTP-0070F2?style=for-the-badge\&logo=sap\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/OData-0070F2?style=for-the-badge&logo=sap&logoColor=white](https://img.shields.io/badge/OData-0070F2?style=for-the-badge\&logo=sap\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SAP%20Gateway-0070F2?style=for-the-badge&logo=sap&logoColor=white](https://img.shields.io/badge/SAP%20Gateway-0070F2?style=for-the-badge\&logo=sap\&logoColor=white)" /> \</p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://appwrite.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" alt="appwrite" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+**Frontend Development**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=himanshu-whatstool&show_icons=true&locale=en&layout=compact" alt="himanshu-whatstool" /></p>
+\<p>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)" />   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge\&logo=bootstrap\&logoColor=white)" /> \</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=himanshu-whatstool&show_icons=true&locale=en" alt="himanshu-whatstool" /></p>
+**Backend & Database**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=himanshu-whatstool&" alt="himanshu-whatstool" /></p>
+\<p>   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge\&logo=mongodb\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/REST%20API-005571?style=for-the-badge](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge)" /> \</p>
+
+**Tools & Platforms**
+
+\<p>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge\&logo=microsoftazure\&logoColor=white)" /> \</p>
+
+---
+
+### 🏢 Areas of Expertise
+
+- SAP UI5 Application Development
+- SAP Fiori User Experience
+- SAP S/4HANA & ERP Concepts
+- MVC Architecture and Data Binding
+- OData Services & REST API Integration
+- SAP Gateway and Backend Communication
+- SAP Fiori Launchpad
+- Authentication and Authorization
+- Reusable UI Components
+- Responsive Enterprise Applications
+- Performance Optimization
+- JavaScript and Modern Frontend Development
+
+---
+
+### 📌 Featured Projects
+
+- **Sales Representative Master Data Management – DKSH**
+
+  - Enterprise application for sales representative onboarding and master data management.
+  - Workflow management, user roles, country configuration and approval processes.
+  - Frontend development and API integration.
+
+- **Vendor Onboarding Application**
+
+  - Application to manage vendor onboarding and lifecycle processes.
+  - Request tracking, task management and notifications.
+
+---
+
+### 🌐 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://linkedin.com/in/himanshu-uoi](https://linkedin.com/in/himanshu-uoi)" target="\_blank">
+&#x20;   \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg)" height="30" width="40" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="[https://fb.com/himanshu.mittal.73113528](https://fb.com/himanshu.mittal.73113528)" target="\_blank">
+&#x20;   \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg)" height="30" width="40" alt="Facebook" />
+&#x20; \</a>
+&#x20; \<a href="[https://mittal420.hashnode.dev/](https://mittal420.hashnode.dev/)" target="\_blank">
+&#x20;   \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg)" height="30" width="40" alt="Hashnode" />
+&#x20; \</a>
+\</p>
+
+- 📧 Email: [**himanshumittal0706@gmail.com**](mailto\:himanshumittal0706@gmail.com)
+- 💻 GitHub: [himanshumittal0706](https://github.com/himanshumittal0706)
+- 📝 Blog: [Hashnode](https://mittal420.hashnode.dev/)
+
+---
+
+### 📊 GitHub Statistics
+
+\<p>
+&#x20; \<img align="center" src="[https://github-readme-stats.vercel.app/api?username=himanshumittal0706&show_icons=true&theme=tokyonight&locale=en](https://github-readme-stats.vercel.app/api?username=himanshumittal0706\&show_icons=true\&theme=tokyonight\&locale=en)" alt="GitHub Stats" />
+\</p>
+
+\<p>
+&#x20; \<img align="center" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=himanshumittal0706&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=himanshumittal0706\&layout=compact\&theme=tokyonight)" alt="Top Languages" />
+\</p>
+
+\<p>
+&#x20; \<img align="center" src="[https://github-readme-streak-stats.herokuapp.com/?user=himanshumittal0706&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=himanshumittal0706\&theme=tokyonight)" alt="GitHub Streak" />
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<strong>🚀 Learning, Building and Growing Every Day!\</strong>
+\</p>
+\<p align="center">Simple Living, High Thinking.\</p>
